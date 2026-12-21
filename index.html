@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Bhavana Palla – Computer Science student exploring software development, Python, AI and technology.">
+
+    <title>Bhavana Palla — Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">BP<span>.</span></a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                aria-label="Switch to dark mode">
+            <span id="themeLabel">Dark mode</span>
+        </button>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero section-container" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    COMPUTER SCIENCE STUDENT
+                    <span class="eyebrow-line"></span>
+                    INDIA
+                </p>
+
+                <h1>
+                    BHAVANA
+                    <span>PALLA<span class="accent-dot">.</span></span>
+                </h1>
+
+                <p class="hero-description">
+                    Exploring technology, writing code, and building
+                    digital experiences through curiosity and creativity.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="primary-link">
+                        Explore my work
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#contact" class="secondary-link">
+                        Get in touch
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image-wrapper">
+
+                <!-- Replace your-photo.jpg with your actual photo -->
+                <div class="hero-image">
+                    <img
+                        src="your-photo.jpg"
+                        alt="Portrait of Bhavana Palla"
+                        onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder');"
+                    >
+
+                    <div class="photo-fallback">
+                        <span>BP</span>
+                        <p>YOUR PHOTOGRAPH</p>
+                    </div>
+                </div>
+
+                <p class="image-caption">
+                    A LITTLE INTRODUCTION TO ME.
+                </p>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>PORTFOLIO / 2026</span>
+                <span>SCROLL TO EXPLORE ↓</span>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-container reveal" id="about">
+
+            <div class="section-heading">
+                <p class="section-number">01 / ABOUT</p>
+                <h2>A little about <span>me.</span></h2>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-label">
+                    <span>WHO I AM</span>
+                </div>
+
+                <div class="about-text">
+
+                    <p class="about-lead">
+                        I'm Bhavana, a Computer Science student interested
+                        in the intersection of technology, creativity,
+                        and problem-solving.
+                    </p>
+
+                    <p>
+                        I enjoy exploring programming, understanding how
+                        things work, and experimenting with new technologies.
+                        My interests include Artificial Intelligence,
+                        Python development, and building useful software
+                        applications.
+                    </p>
+
+                    <p>
+                        Outside technology, I enjoy gaming, discovering
+                        new ideas, and continuously learning something new.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section-container reveal" id="skills">
+
+            <div class="section-heading">
+                <p class="section-number">02 / SKILLS</p>
+                <h2>Things I <span>work with.</span></h2>
+            </div>
+
+            <div class="skills-layout">
+
+                <div class="skills-intro">
+                    <p>
+                        Technologies and tools I'm learning, practising,
+                        and exploring through projects.
+                    </p>
+                </div>
+
+                <div class="skills-list">
+
+                    <div class="skill-group">
+                        <h3>01 — DEVELOPMENT</h3>
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p>JavaScript</p>
+                        <p>Python</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>02 — TOOLS & TECHNOLOGIES</h3>
+                        <p>Visual Studio Code</p>
+                        <p>Git & GitHub</p>
+                        <p>OpenCV <span class="learning-tag">Exploring</span></p>
+                        <p>MediaPipe <span class="learning-tag">Exploring</span></p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>03 — AREAS OF INTEREST</h3>
+                        <p>Artificial Intelligence</p>
+                        <p>Python Automation</p>
+                        <p>Computer Vision</p>
+                        <p>Software Development</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section-container reveal" id="projects">
+
+            <div class="section-heading">
+                <p class="section-number">03 / SELECTED WORK</p>
+                <h2>Projects & <span>experiments.</span></h2>
+            </div>
+
+            <p class="projects-intro">
+                A collection of projects where I explore ideas
+                and put my development skills into practice.
+            </p>
+
+
+            <!-- PROJECT 01 -->
+            <article class="project-row">
+
+                <div class="project-number">
+                    01
+                </div>
+
+                <div class="project-info">
+
+                    <p class="project-category">
+                        WEB DEVELOPMENT
+                    </p>
+
+                    <h3>B-Care<span>.</span></h3>
+
+                    <p class="project-description">
+                        An online health service platform designed to
+                        provide users with a convenient digital space
+                        for accessing health-related services.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Web Development</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+                <a
+                    href="https://github.com/bhavana-afk/B-Care.git"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                    aria-label="View B-Care on GitHub">
+                    VIEW PROJECT ↗
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT 02 -->
+            <article class="project-row">
+
+                <div class="project-number">
+                    02
+                </div>
+
+                <div class="project-info">
+
+                    <p class="project-category">
+                        PERSONAL WEB APPLICATION
+                    </p>
+
+                    <h3>Personal Diary<span>.</span></h3>
+
+                    <p class="project-description">
+                        A personal journaling application that allows
+                        users to write, track, and save their daily
+                        thoughts and experiences.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+                <a
+                    href="https://github.com/bhavana-afk/3diary.html.git"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                    aria-label="View Personal Diary on GitHub">
+                    VIEW PROJECT ↗
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section-container reveal" id="contact">
+
+            <p class="section-number">04 / CONTACT</p>
+
+            <div class="contact-content">
+
+                <p class="contact-small">
+                    HAVE AN IDEA OR AN OPPORTUNITY?
+                </p>
+
+                <h2>
+                    Let's start a
+                    <span>conversation.</span>
+                </h2>
+
+                <a
+                    href="mailto:pallabhavana3@gmail.com"
+                    class="email-link">
+                    pallabhavana3@gmail.com
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="social-links">
+
+                <a
+                    href="https://www.linkedin.com/in/bhavana-palla-01370137a/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    LINKEDIN ↗
+                </a>
+
+                <a
+                    href="https://github.com/bhavana-afk"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GITHUB ↗
+                </a>
+
+                <a href="mailto:pallabhavana3@gmail.com">
+                    EMAIL ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="footer-logo">
+            BP<span>.</span>
+        </a>
+
+        <p>
+            Designed & developed by Bhavana Palla.
+        </p>
+
+        <a href="#home" class="back-to-top">
+            BACK TO TOP ↑
+        </a>
+
+    </footer>
+
+</body>
+</html>
